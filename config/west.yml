@@ -7,13 +7,13 @@ manifest:
   projects:
     - name: zmk
       remote: urob
-      revision: main
+      revision: 75334549c1e0876c74d5e1ebf600db5b99a57022
       import: app/west.yml
     - name: zmk-helpers
       remote: urob
       revision: main
     - name: nice-view-gem #new entry
       remote: m165437 #new entry
-      revision: main #new entry
+      revision: v0.3.0 # LVGL 8, matching this ZMK fork's Zephyr 3.5
   self:
     path: config
