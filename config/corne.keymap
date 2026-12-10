@@ -40,9 +40,8 @@
         // misc 
 
         layer_1 {
-            // Hold the left layer thumb key and press Q to unlock ZMK Studio.
             bindings = <
-&mo 5  &studio_unlock  &none  &none  &none  &none        &none      &none     &none   &none      &none  &kp BSPC
+&mo 5  &none  &none  &none  &none  &none        &none      &none     &none   &none      &none  &kp BSPC
 &none  &mo 4  &none  &none  &none  &none        &kp LEFT   &kp DOWN  &kp UP  &kp RIGHT  &none  &none
 &none  &none  &none  &none  &none  &none        &none      &none     &none   &none      &none  &none
                      &none  &none  &kp ENTER    &kp SPACE  &mo 3     &none
@@ -52,9 +51,10 @@
         // symbols
 
         layer_2 {
+            // Hold the right layer thumb key and press A to unlock ZMK Studio.
             bindings = <
 &kp ESCAPE  &kp EXCL  &kp AT  &kp HASH   &kp DLLR   &kp PRCNT    &kp CARET  &kp AMPS              &kp ASTRK              &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BSPC
-&kp LCTRL   &none     &none   &kp EQUAL  &kp TILDE  &kp PLUS     &kp MINUS  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH     &kp UNDERSCORE     &kp GRAVE
+&kp LCTRL   &studio_unlock  &none   &kp EQUAL  &kp TILDE  &kp PLUS     &kp MINUS  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH     &kp UNDERSCORE     &kp GRAVE
 &kp LSHFT   &none     &none   &none      &none      &none        &none      &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE          &kp FSLH           &kp RIGHT_SHIFT
                               &kp TAB    &mo 3      &kp ENTER    &kp SPACE  &trans                &kp RALT
             >;

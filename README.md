@@ -10,7 +10,7 @@ The firmware and build workflow are pinned to the existing urob fork revision. T
 2. Flash each half with its matching `.uf2` file. Connect that half over USB, enter its bootloader (usually by double-pressing reset), and copy the file to the bootloader drive.
 3. Connect the left half with a USB data cable and open https://zmk.studio/ in Chrome or Edge.
 4. Connect over USB and select the keyboard.
-5. Hold the left middle thumb key (the navigation layer key between Tab and Enter) and press the physical Q key to unlock Studio.
+5. Hold the right middle thumb key (the symbols layer key between Space and Right Alt) and press the physical A key to unlock Studio.
 6. Select a layer and key, change the binding, and save the changes in Studio.
 
 Studio stores edits on the keyboard, not in this repository. Later changes to `config/corne.keymap` require **Restore Stock Settings** in Studio to replace the saved layout with the flashed layout. Keep the Studio unlock binding accessible when editing.
