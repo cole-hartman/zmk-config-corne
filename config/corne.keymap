@@ -41,10 +41,10 @@
             // Hold the right layer thumb key and press A to unlock ZMK Studio.
 
             bindings = <
-&kp ESCAPE        &kp EXCL   &kp AT     &kp HASH        &kp DLLR   &kp PRCNT           &kp CARET  &kp AMPS              &kp ASTRK              &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BSPC
-&kp LEFT_CONTROL  &kp GRAVE  &kp EQUAL  &kp UNDERSCORE  &kp TILDE  &kp PLUS            &kp SLASH  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp MINUS         &kp SEMI           &kp ENTER
-&kp LSHFT         &none      &none      &kp C           &none      &none               &none      &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE          &kp FSLH           &kp RIGHT_SHIFT
-                                        &kp LEFT_ALT    &mo 3      &kp LEFT_COMMAND    &kp SPACE  &mo 3                 &kp TAB
+&kp ESCAPE        &kp EXCL   &kp AT     &kp HASH        &kp DLLR       &kp PRCNT           &kp CARET  &kp AMPS              &kp ASTRK              &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BSPC
+&kp LEFT_CONTROL  &kp GRAVE  &kp EQUAL  &kp UNDERSCORE  &kp MINUS      &kp PLUS            &kp TILDE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp SEMI          &kp COLON          &kp ENTER
+&kp LSHFT         &none      &none      &kp C           &kp BACKSLASH  &none               &none      &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE          &kp FSLH           &kp RIGHT_SHIFT
+                                        &kp LEFT_ALT    &mo 3          &kp LEFT_COMMAND    &kp SPACE  &mo 3                 &kp TAB
             >;
         };
 
