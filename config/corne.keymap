@@ -30,10 +30,10 @@
 
         base {
             bindings = <
-&kp ESCAPE      &kp Q  &kp W  &kp E         &kp R  &kp T               &kp Y      &kp U  &kp I      &kp O    &kp P     &kp BSPC
-&kp CAPS        &kp A  &kp S  &kp D         &kp F  &kp G               &kp H      &kp J  &kp K      &kp L    &kp SEMI  &kp ENTER
-&kp LEFT_SHIFT  &kp Z  &kp X  &kp C         &kp V  &kp B               &kp N      &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp RIGHT_SHIFT
-                              &kp LEFT_ALT  &mo 1  &kp LEFT_COMMAND    &kp SPACE  &mo 2  &kp TAB
+&kp ESCAPE      &kp Q  &kp W  &kp E         &kp R  &kp T               &kp Y      &kp U  &kp I      &kp O    &kp P           &kp BSPC
+&kp CAPS        &kp A  &kp S  &kp D         &kp F  &kp G               &kp H      &kp J  &kp K      &kp L    &kp APOSTROPHE  &kp ENTER
+&kp LEFT_SHIFT  &kp Z  &kp X  &kp C         &kp V  &kp B               &kp N      &kp M  &kp COMMA  &kp DOT  &kp FSLH        &kp RIGHT_SHIFT
+                              &kp LEFT_ALT  &mo 2  &kp LEFT_COMMAND    &kp SPACE  &mo 1  &kp TAB
             >;
         };
 
@@ -41,19 +41,19 @@
             // Hold the right layer thumb key and press A to unlock ZMK Studio.
 
             bindings = <
-&kp ESCAPE    &kp EXCL          &kp AT  &kp HASH      &kp DLLR  &kp PRCNT           &kp CARET  &kp AMPS  &kp ASTRK         &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BSPC
-&kp CAPSLOCK  &kp GRAVE         &none   &none         &none     &none               &none      &kp APOS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET     &kp BACKSLASH          &kp ENTER
-&kp LSHFT     &kp LEFT_CONTROL  &none   &none         &none     &none               &none      &none     &kp MINUS         &kp EQUAL             &kp FSLH               &kp RIGHT_SHIFT
-                                        &kp LEFT_ALT  &mo 3     &kp LEFT_COMMAND    &kp SPACE  &mo 3     &kp TAB
+&kp ESCAPE        &kp EXCL   &kp AT     &kp HASH        &kp DLLR   &kp PRCNT           &kp CARET  &kp AMPS              &kp ASTRK              &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BSPC
+&kp LEFT_CONTROL  &kp GRAVE  &kp EQUAL  &kp UNDERSCORE  &kp TILDE  &kp PLUS            &kp MINUS  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH     &kp SEMI           &kp ENTER
+&kp LSHFT         &none      &none      &kp C           &none      &none               &none      &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp PIPE          &kp FSLH           &kp RIGHT_SHIFT
+                                        &kp LEFT_ALT    &mo 3      &kp LEFT_COMMAND    &kp SPACE  &mo 3                 &kp TAB
             >;
         };
 
         numbers {
             bindings = <
-&none  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5    &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BSPC
-&mo 4  &mo 0         &none         &none         &none         &none     &none         &none         &none         &none         &none         &kp ENTER
-&none  &none         &none         &none         &none         &none     &none         &none         &none         &none         &none         &none
-                                   &none         &mo 3         &none     &kp SPACE     &none         &none
+&kp ESCAPE  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5      &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp BSPC
+&mo 4       &mo 0         &kp EQUAL     &none         &none         &kp PLUS    &kp MINUS     &none         &none         &none         &none         &kp ENTER
+&none       &none         &none         &none         &none         &none       &none         &none         &kp COMMA     &kp PERIOD    &kp SLASH     &none
+                                        &none         &none         &none       &kp SPACE     &mo 3         &kp TAB
             >;
         };
 
